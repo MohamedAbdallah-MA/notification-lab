@@ -5,6 +5,12 @@
     "readme": "README.md",
     "type": "library",
     "license": "MIT",
+    "authors": [
+        {
+            "name": "Mohamed Abdallah",
+            "homepage": "https://github.com/MohamedAbdallah-MA"
+        }
+    ],
     "require": {
         "php": "^8.2",
         "google/auth": "^1.50",
